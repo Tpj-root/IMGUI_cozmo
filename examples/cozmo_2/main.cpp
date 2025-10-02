@@ -50,7 +50,7 @@ int main(int, char**)
         grid.DrawPixel(ImVec2(50, 50));            // single blue pixel at (50,50)
         grid.DrawPixel(ImVec2(60, 60), 2, IM_COL32(255,0,0,255)); // red 2×2 pixel
 
-        grid.DrawMatrixAni(ImVec2(200, 200), 40);   // green matrix animation in a 40×40 square
+        grid.DrawMatrixAni(ImVec2(0, 0), 240);   // green matrix animation in a 40×40 square
 
 
         ImGui::End();
